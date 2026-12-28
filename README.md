@@ -1,17 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Usman%20Rasheed%20Siddiqui&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Computer%20Systems%20Engineering%20Student&descSize=18&descAlignY=62" width="100%"/>
+  <img src="./assets/banner.svg" alt="Usman Rasheed Siddiqui" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Backend+Development+%7C+Django+%26+REST+APIs;AI+%26+LLM+Applications;Blockchain+%26+Smart+Contracts;Computer+Architecture+%7C+RISC-V" alt="Typing animation"/>
+  <a href="https://www.linkedin.com/in/usman-rasheed-siddiqui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Usman-Rasheed-Siddiqui"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/usman-rasheed-siddiqui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Usman-Rasheed-Siddiqui"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+<br/>
 
-## About
+<img src="./assets/h-about.svg" alt="About Me" width="100%"/>
 
 Computer Systems Engineering student at **NED University of Engineering & Technology**, focused on building practical software systems across **backend development, AI, data, APIs and blockchain**. I enjoy turning ideas into working projects, from REST APIs and AI-powered applications to smart contracts and processor designs.
 
@@ -19,9 +17,15 @@ Computer Systems Engineering student at **NED University of Engineering & Techno
 - Organizer, ZeroToShip | Summer Activity 2026
 - NED Iqbal Leadership Fellowship, 2026
 
----
+<br/>
 
-## Tech Stack
+<img src="./assets/h-stack.svg" alt="Tech Stack" width="100%"/>
+
+<img src="./assets/marquee.svg" alt="Tech stack" width="100%"/>
+
+<details>
+<summary><b>Browse the stack by category</b></summary>
+<br/>
 
 ### Languages
 
@@ -74,11 +78,18 @@ Computer Systems Engineering student at **NED University of Engineering & Techno
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
----
+</details>
 
-## Featured Projects
+<br/>
 
-### F1 Educational Platform
+<img src="./assets/h-projects.svg" alt="Featured Projects" width="100%"/>
+
+<img src="./assets/p-f1.svg" alt="F1 Educational Platform" width="100%"/>
+
+<details>
+<summary><b>More about F1 Educational Platform</b></summary>
+<br/>
+
 Educational Formula 1 platform combining structured F1 data with an AI assistant.
 
 - Django REST API backend serving drivers, constructors, circuits, races and results
@@ -87,7 +98,14 @@ Educational Formula 1 platform combining structured F1 data with an AI assistant
 
 **Tech:** React · TypeScript · Tailwind CSS · Django REST Framework · PostgreSQL · Supabase · Gemini API
 
-### RISC-V Processor & Custom CPU (Logisim)
+</details>
+
+<img src="./assets/p-riscv.svg" alt="RISC-V Processor & Custom CPU" width="100%"/>
+
+<details>
+<summary><b>More about RISC-V Processor & Custom CPU</b></summary>
+<br/>
+
 RISC-V-based processor built in Logisim for Computer Organization & Design / Digital Logic Design coursework.
 
 - Implemented and connected the core datapath components
@@ -96,7 +114,14 @@ RISC-V-based processor built in Logisim for Computer Organization & Design / Dig
 
 **Tech:** RISC-V · Logisim · Digital Logic · Computer Architecture
 
-### Skills-Based Certificate Issuing System
+</details>
+
+<img src="./assets/p-cert.svg" alt="Skills-Based Certificate Issuing System" width="100%"/>
+
+<details>
+<summary><b>More about Skills-Based Certificate Issuing System</b></summary>
+<br/>
+
 Ethereum smart-contract system that issues skill-based certificates based on predefined eligibility requirements.
 
 - Role-based authorization, skill records and eligibility validation
@@ -108,9 +133,11 @@ Citizen + Skills  →  Validation  →  Certificate
 
 **Tech:** Solidity · Ethereum · Remix IDE · MetaMask
 
----
+</details>
 
-## Leadership: CIS Community
+<br/>
+
+<img src="./assets/h-leader.svg" alt="Leadership: CIS Community" width="100%"/>
 
 **ZeroToShip | Summer Activity 2026** is a guided, project-based coding activity that helps students go from an idea to a completed, documented project. As Head of Team Coding & Innovation, I handled:
 
@@ -118,9 +145,9 @@ Citizen + Skills  →  Validation  →  Certificate
 - Submission and evaluation processes, final project evaluation
 - Certificate coordination and sponsor/participant communication
 
----
+<br/>
 
-## GitHub Stats
+<img src="./assets/h-stats.svg" alt="GitHub Stats" width="100%"/>
 
 <p align="center">
   <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="49%"/>
@@ -139,27 +166,31 @@ Citizen + Skills  →  Validation  →  Certificate
   <img src="https://ghchart.rshah.org/58a6ff/Usman-Rasheed-Siddiqui" alt="Contribution graph" width="100%"/>
 </p>
 
----
+<br/>
 
-## Currently Exploring
+<img src="./assets/h-explore.svg" alt="Currently Exploring" width="100%"/>
 
 AI agents and LLM applications · AI + REST API integration · Data cleaning and provenance · Blockchain-based integrity systems · Scalable backend architecture · Database design · Full-stack development
 
-## Coursework
+<br/>
+
+<img src="./assets/h-learn.svg" alt="Coursework & Resources" width="100%"/>
 
 Object-Oriented Programming · Data Structures & Algorithms · Database Management Systems · Computer Networks · Digital Logic Design · Computer Architecture · Artificial Intelligence · Machine Learning · Blockchain Technologies
 
-## University Labs & Learning Resources
+### University Labs & Learning Resources
 
 I share subject-wise lab work, practicals and learning resources (C, Python, OOP, DSA, Cisco Packet Tracer networking, AI/ML, digital logic and computer architecture, Solidity) to help batch mates and juniors.
 
 > These resources are shared for learning and reference. Use them to understand the concepts and build your own solutions rather than copying.
 
----
+<br/>
 
-## Contact
+<img src="./assets/h-contact.svg" alt="Let us Connect" width="100%"/>
 
-<p>
-  <a href="https://www.linkedin.com/in/usman-rasheed-siddiqui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Usman-Rasheed-Siddiqui"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/usman-rasheed-siddiqui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Usman-Rasheed-Siddiqui"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
+
+<img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
