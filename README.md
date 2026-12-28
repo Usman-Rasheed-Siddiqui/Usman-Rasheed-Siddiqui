@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/usman-rasheed-siddiqui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Usman-Rasheed-Siddiqui"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://usman-rasheed-siddiqui.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4ADE80?style=for-the-badge&logo=vercel&logoColor=050a08" alt="Portfolio"/></a>
 </p>
 
 <br/>
@@ -19,9 +20,9 @@ Computer Systems Engineering student at **NED University of Engineering & Techno
 
 <br/>
 
-<img src="./assets/h-stack.svg" alt="Tech Stack" width="100%"/>
+<img src="./assets/h-stack.svg" alt="Skills" width="100%"/>
 
-<img src="./assets/marquee.svg" alt="Tech stack" width="100%"/>
+<img src="./assets/marquee.svg" alt="Skills" width="100%"/>
 
 <details>
 <summary><b>Browse the stack by category</b></summary>
@@ -84,42 +85,16 @@ Computer Systems Engineering student at **NED University of Engineering & Techno
 
 <img src="./assets/h-projects.svg" alt="Featured Projects" width="100%"/>
 
-<img src="./assets/p-f1.svg" alt="F1 Educational Platform" width="100%"/>
+<a href="https://github.com/Usman-Rasheed-Siddiqui/Formula-One"><img src="./assets/p-f1.svg" alt="Formula 1 Dashboard" width="100%"/></a>
+
+<a href="https://github.com/Usman-Rasheed-Siddiqui/Computer-Vision-and-AI-Based-Construction-Site-Monitoring-via-Satellite-Imagery"><img src="./assets/p-sightline.svg" alt="Sightline" width="100%"/></a>
+
+<a href="https://github.com/Usman-Rasheed-Siddiqui/Blockchain-Based-CSV-Dataset-Provenance-and-Integrity-Tracking-System"><img src="./assets/p-verichain.svg" alt="VeriChain" width="100%"/></a>
+
+<img src="./assets/p-riscv.svg" alt="RISC-V Processor and Custom CPU" width="100%"/>
 
 <details>
-<summary><b>More about F1 Educational Platform</b></summary>
-<br/>
-
-Educational Formula 1 platform combining structured F1 data with an AI assistant.
-
-- Django REST API backend serving drivers, constructors, circuits, races and results
-- F1-focused AI assistant with page-aware context and database querying (Gemini API)
-- Integration with trusted live F1 data sources
-
-**Tech:** React · TypeScript · Tailwind CSS · Django REST Framework · PostgreSQL · Supabase · Gemini API
-
-</details>
-
-<img src="./assets/p-riscv.svg" alt="RISC-V Processor & Custom CPU" width="100%"/>
-
-<details>
-<summary><b>More about RISC-V Processor & Custom CPU</b></summary>
-<br/>
-
-RISC-V-based processor built in Logisim for Computer Organization & Design / Digital Logic Design coursework.
-
-- Implemented and connected the core datapath components
-- Worked with RISC-V instruction formats and execution
-- Designed a custom processor architecture as an extension of the base implementation
-
-**Tech:** RISC-V · Logisim · Digital Logic · Computer Architecture
-
-</details>
-
-<img src="./assets/p-cert.svg" alt="Skills-Based Certificate Issuing System" width="100%"/>
-
-<details>
-<summary><b>More about Skills-Based Certificate Issuing System</b></summary>
+<summary><b>Another project: Skills-Based Certificate Issuing System</b></summary>
 <br/>
 
 Ethereum smart-contract system that issues skill-based certificates based on predefined eligibility requirements.
@@ -163,7 +138,7 @@ Citizen + Skills  →  Validation  →  Certificate
 ### Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/Usman-Rasheed-Siddiqui" alt="Contribution graph" width="100%"/>
+  <img src="https://ghchart.rshah.org/4ade80/Usman-Rasheed-Siddiqui" alt="Contribution graph" width="100%"/>
 </p>
 
 <br/>
@@ -191,6 +166,7 @@ I share subject-wise lab work, practicals and learning resources (C, Python, OOP
 <p align="center">
   <a href="https://www.linkedin.com/in/usman-rasheed-siddiqui/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Usman-Rasheed-Siddiqui"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://usman-rasheed-siddiqui.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4ADE80?style=for-the-badge&logo=vercel&logoColor=050a08" alt="Portfolio"/></a>
 </p>
 
 <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
